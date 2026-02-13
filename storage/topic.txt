@@ -1,0 +1,100 @@
+Installing Python and Setting Up the Environment
+Python Syntax Basics
+Variables and Data Types
+Working with Strings
+Working with Lists
+Tuples and Their Use Cases
+Sets and When to Use Them
+Dictionaries and Key-Value Data
+If, Elif, and Else Statements
+For Loops in Python
+While Loops
+Break, Continue, and Pass Statements
+List Comprehensions
+Functions in Python
+Return Statements and Parameters
+Default and Keyword Arguments
+*args and **kwargs Explained
+Lambda Functions
+Recursion in Python
+Variable Scope and the LEGB Rule
+Introduction to Decorators
+Chaining Multiple Decorators
+Generators and the Yield Keyword
+Iterators vs Iterables
+Error Handling with Try and Except
+Raising Custom Exceptions
+Writing Custom Exceptions
+File Handling (Read/Write Files)
+Working with JSON Data
+Working with CSV Files
+Virtual Environments (venv)
+Installing and Managing Packages with pip
+Python Standard Library Overview
+Working with datetime Module
+Random Module and Use Cases
+Math Module Essentials
+Object-Oriented Programming (OOP) Basics
+Classes and Objects
+Constructors (init) Explained
+Instance vs Class Variables
+Methods in Classes
+Inheritance in Python
+Multiple Inheritance
+Method Overriding
+Encapsulation and Private Attributes
+Polymorphism in Python
+Magic (Dunder) Methods
+Dataclasses in Python
+Type Hinting and Annotations
+Python Naming Conventions (PEP 8)
+Writing Clean and Readable Code
+Python Project Structure Best Practices
+Logging Basics in Python
+Debugging Techniques
+Using pdb (Python Debugger)
+Unit Testing with unittest
+Testing with pytest
+Mocking in Python Tests
+Working with APIs using requests
+Building a Simple REST API with Flask
+Introduction to FastAPI
+Building a CLI Tool with argparse
+Working with Environment Variables
+Using .env Files in Python Projects
+Working with SQLite in Python
+Introduction to SQLAlchemy ORM
+Asynchronous Programming with asyncio
+Threads in Python
+Multiprocessing in Python
+Understanding the GIL
+Web Scraping with BeautifulSoup
+Automating Tasks with Python Scripts
+Sending Emails with Python
+Working with Regular Expressions (re module)
+Handling Large Files Efficiently
+Memory Management in Python
+Profiling Python Code
+Packaging Your Python Project
+Creating and Publishing a PyPI Package
+Working with Docker for Python Apps
+CI/CD Basics for Python Projects
+Using Git with Python Projects
+Building a Telegram Bot with Python
+Working with WebSockets in Python
+Rate Limiting in Python Applications
+Caching with Redis in Python
+Background Tasks with Celery
+Data Validation with Pydantic
+Working with Pandas for Data Analysis
+Data Visualization with Matplotlib
+Intro to NumPy
+Building a Simple Chatbot with Python
+Authentication and JWT in Python
+Secure Password Hashing (bcrypt)
+Writing Pythonic Code
+Common Python Interview Questions
+Performance Optimization Techniques
+Refactoring Legacy Python Code
+Designing Scalable Python Applications
+From Script to Production: Deploying a Python App
