@@ -1,17 +1,17 @@
 import random
 from llm.prompts import (
     TUTORIAL_TEMPLATE,
-    SNIPPET_TEMPLATE,
+    # SNIPPET_TEMPLATE,
     TIP_TEMPLATE,
-    DEBUG_TEMPLATE,
+    # DEBUG_TEMPLATE,
 )
 
 
 CONTENT_TYPES = {
     "tutorial": TUTORIAL_TEMPLATE,
-    "snippet": SNIPPET_TEMPLATE,
+    # "snippet": SNIPPET_TEMPLATE,
     "tip": TIP_TEMPLATE,
-    "debug": DEBUG_TEMPLATE,
+    # "debug": DEBUG_TEMPLATE,
 }
 
 
